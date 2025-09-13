@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo" href="#">
+                Mooty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                 <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center gap-md-4">
+                    <li class="nav-item">
+                        <a class="nav-link active navbar-link text-uppercase" aria-current="page" href="#">our flavors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-uppercase" href="#">our story</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-uppercase" href="#">locations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-uppercase" href="#">press</a>
+                    </li>
+                    <button class="btn position-relative" type="button">
+                        <i class="fa-solid fa-store "></i>
+                        <span class="position-absolute top-0 start-70 translate-middle badge rounded-pill bg-danger">
+                            0
+                            <span class="visually-hidden">unread messages</span>
+                        </span>
+                    </button>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7">
+                    <img src="img/macarons-in-cup.png" class="border rounded img-fluid" alt="">
+                </div>
+                <div class="col-md-5 hero-right py-5 rounded px-4">
+                    <h5 class="text-capitalize">the pink macaron</h5>
+                    <h1 class="fw-bolder text-capitalize">Berry blush</h1>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span>52,345 Reviews</span>
+                    </div>
+                    <p>A soft bite of sweetness Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+                    
+                    <div class="row g-3">
+                        
+                        <!-- Offer 1 -->
+                        <div class="col-md-6">
+                        <div class="card offer" onclick="selectOffer(this)">
+                            <div class="card-body text-center">
+                            <h5 class="card-title">Single treat</h5>
+                            <p class="card-text">$8.95 / month</p>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Offer 2 -->
+                        <div class="col-md-6">
+                        <div class="card offer" onclick="selectOffer(this)">
+                            <div class="card-body text-center">
+                            <h5 class="card-title">Pack of 6</h5>
+                            <p class="card-text">$45.95 / month</p>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- Offer 3 -->
+                        <div class="col-md-6">
+                        <div class="card offer" onclick="selectOffer(this)">
+                            <div class="card-body text-center">
+                            <h5 class="card-title">Party box</h5>
+                            <p class="card-text">$85.95 / month</p>
+                            </div>
+                        </div>
+                        </div>
+                        
+                    </div>
+                    <button class="btn main-btn mt-4 rounded-pill">Add to cart</button>
+
+
+
+
+
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="sweet-logic text-center my-2">
+        <div class="container rounded p-3">
+            <h2 class="text-capitalize fw-bold my-3">sweet logic for picking mooty</h2>
+            <div class="row">
+                <div class="col-3">
+                    <i class="fa-solid fa-leaf fs-1 mb-3"></i>
+                    <h5 class="fw-bolder">Natural Ingredients</h5>
+                </div>
+                <div class="col-3">
+                    <i class="fa-solid fa-bowl-food fs-1 mb-3"></i>
+                    <h5 class="fw-bolder">Gluten-free</h5>
+                </div>
+                <div class="col-3">
+                    <i class="fa-solid fa-hand-holding-hand fs-1 mb-3"></i>
+                    <h5 class="fw-bolder">Gluten-free</h5>
+                </div>
+                <div class="col-3">
+                    <i class="fa-solid fa-swatchbook fs-1 mb-3"></i>
+                    <h5 class="fw-bolder">Color-free</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="fun-facts">
+        <div class="container py-5 rounded">
+            <div class="row align-items-center">
+                <div class="col-md-5 ms-5">
+                    <h2 class="text-capitalize fw-bold mb-3">fun facts about mooty macarons</h2>
+                    <ul>
+                        <li>Our pink shade is inspured by the parisian sunset.</li>
+                        <li>We use only natural ingredients, no artificial colors or flavors.</li>
+                        <li>Our macarons are gluten-free and made with almond flour.</li>
+                    </ul>
+                </div>
+                <div class="col-md-5 ms-5">
+                    <img src="img/high-angle-stack-macarons-with-heart-ribbon.jpg" class="img-fluid rounded" alt="">
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <div class="video">
+        <div class="container p-0 rounded my-3">
+            <img src="img/horizontal-line.jpg" class="img-fluid">
+        </div>
+    </div>
+    <div class="feedback">
+        <div class="container py-4">
+            <div class="row">
+                    <div class="col-6 text-start">
+                        <h2 class="fw-bolder mb-5 text-uppercase">Customer Reviews</h2>
+                    </div>
+                    <div class="col-6 text-end">
+                        <button class="btn secondary-btn rounded-pill" type="button" data-bs-target="#carouselExample2" data-bs-slide="prev">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="btn secondary-btn rounded-pill" type="button" data-bs-target="#carouselExample2" data-bs-slide="next">
+                            <i class="fa-solid fa-chevron-right "></i>
+                        </button>
+                    </div>
+
+            </div>
+            <div id="carouselExample2" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="d-flex justify-content-center align-items-center flex-column">
+                            <div class="col-8 text-center">
+                                <blockquote class="blockquote">
+                                    <p class="mb-0">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante."</p>
+                            
+                                </blockquote>
+                                <i class="fa-solid fa-circle-user fs-1"></i>
+                                <p>User1</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center align-items-center flex-column">
+                            <div class="col-8 text-center">
+                                <blockquote class="blockquote">
+                                    <p class="mb-0">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante."</p>
+                            
+                                </blockquote>
+                                <i class="fa-solid fa-circle-user fs-1"></i>
+                                <p>User2</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="d-flex justify-content-center align-items-center flex-column">
+                            <div class="col-8 text-center">
+                                <blockquote class="blockquote">
+                                    <p class="mb-0">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante."</p>
+                            
+                                </blockquote>
+                                <i class="fa-solid fa-circle-user fs-1"></i>
+                                <p>User3</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <!-- Half Circle Section -->
+    <section class="half-circle text-center text-white">
+    <div class="container">
+        <h2 class="fw-bold">Get a taste of the Mooty Macaroons</h2>
+        <p class="mb-4 red">Join our email list for exclusive news, sweeter surprises and more!</p>
+        <form class="d-flex justify-content-center">
+        <input type="email" class="form-control w-auto rounded-pill me-2" placeholder="Your email here" required>
+        <button type="submit" class="btn main-btn rounded-pill fw-bold">Send</button>
+        </form>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-center py-4">
+    <div class="container">
+        
+            
+                <h3 class="fw-bold logo">Mooty</h3>
+                <p class="mb-2">&copy; 2025 Mooty | All Rights Reserved</p>
+            
+            
+                <ul class="list-inline">
+                    <li class="list-inline-item"><a href="#" class="text-decoration-none text-danger">Our Flavors</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-decoration-none text-danger">Our Story</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-decoration-none text-danger">Locations</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-decoration-none text-danger">Press</a></li>
+                </ul>
+           
+        
+    </div>
+    </footer>
+
+    
+    <script>
+        function selectOffer(card) {
+            document.querySelectorAll('.offer').forEach(el => el.classList.remove('selected'));
+            card.classList.add('selected');
+        }
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
